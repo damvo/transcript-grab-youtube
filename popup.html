@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 260px;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #fff;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      color: #0a8dff;
+    }
+    h1 {
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #065fd4, #0a8dff);
+      color: #fff;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    button:hover:not(:disabled) {
+      transform: scale(1.02);
+      box-shadow: 0 4px 12px rgba(6,95,212,0.4);
+    }
+    button:disabled { opacity: 0.7; cursor: wait; }
+    button.ok { background: linear-gradient(90deg, #1e8e3e, #34a853); }
+    button.fail { background: #c5221f; }
+    #msg {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 13px;
+      color: #8b949e;
+    }
+    .nope {
+      text-align: center;
+      padding: 20px 0;
+    }
+    .nope p { margin-top: 12px; color: #8b949e; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
